@@ -1,0 +1,9 @@
+{
+  "facts:work:1": "Holds 0.5 litres. Weighs 620 g. Boils in 3 minutes. Folds flat.",
+  "rivals:work:1": "Rival A weighs 900 g. Rival B weighs 750 g and does not fold.",
+  "draft:work:1": "Meet the lightest kettle in the world. It folds flat and boils in 3 minutes.",
+  "draft:review:1": {"approve": false, "notes": "'Lightest in the world' is not in the research. It only beats two rivals."},
+  "draft:work:2": "Meet a travel kettle that weighs 620 g, less than both rivals we compared. It folds flat. It boils half a litre in 3 minutes.",
+  "draft:review:2": {"approve": true, "notes": "Every claim is covered."},
+  "title:work:1": "A 620 g kettle that folds flat"
+}

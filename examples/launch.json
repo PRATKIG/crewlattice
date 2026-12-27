@@ -1,0 +1,16 @@
+{
+  "goal": "Write a launch post for a travel kettle",
+  "agents": {
+    "researcher": "You collect facts and never invent any.",
+    "analyst": "You compare products.",
+    "writer": "You write short, plain sentences.",
+    "editor": "You reject any claim the research does not support."
+  },
+  "tasks": [
+    {"id": "facts", "agent": "researcher", "do": "List the facts about our kettle."},
+    {"id": "rivals", "agent": "analyst", "do": "Compare it with two other travel kettles."},
+    {"id": "draft", "agent": "writer", "do": "Write the post in three sentences.", "needs": ["facts", "rivals"],
+     "review": {"by": "editor", "rounds": 3}},
+    {"id": "title", "agent": "writer", "do": "Write a title for the post.", "needs": ["draft"]}
+  ]
+}
